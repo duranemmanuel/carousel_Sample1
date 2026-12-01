@@ -1,0 +1,10 @@
+*{
+    margin: 0px;
+    background-color: bisque;
+}
+#carousel_container{
+    margin: 10px;
+    background-color: red;
+    width: 95%;
+    height: 95svh;
+}
